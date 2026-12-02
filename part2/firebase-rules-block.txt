@@ -1,0 +1,48 @@
+  "quiz": {
+    "s": {
+      "$code": {
+        ".read": "auth != null && data.child('host').val() === auth.uid",
+        ".write": "auth != null && $code.matches(/^[0-9]{4}$/) && (data.child('host').val() === auth.uid || ((!data.exists() || data.child('created').val() < now - 10800000) && newData.child('host').val() === auth.uid))",
+        "state": {
+          ".read": "auth != null"
+        },
+        "board": {
+          ".read": "auth != null"
+        },
+        "players": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid",
+            ".write": "auth != null && auth.uid === $uid && root.child('quiz/s/' + $code + '/host').exists()",
+            ".validate": "newData.hasChild('n')",
+            "n": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"
+            },
+            "j": {
+              ".validate": "newData.isNumber()"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        },
+        "answers": {
+          "$qk": {
+            "$uid": {
+              ".read": "auth != null && auth.uid === $uid",
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && newData.exists() && root.child('quiz/s/' + $code + '/state/phase').val() === 'question' && root.child('quiz/s/' + $code + '/state/qk').val() === $qk && now <= root.child('quiz/s/' + $code + '/state/startAt').val() + root.child('quiz/s/' + $code + '/state/dur').val() * 1000 + 3000",
+              ".validate": "newData.hasChildren(['c', 'at'])",
+              "c": {
+                ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 3"
+              },
+              "at": {
+                ".validate": "newData.val() === now"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          }
+        }
+      }
+    }
+  }

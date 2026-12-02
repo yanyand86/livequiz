@@ -1,0 +1,133 @@
+{
+  "id": "part2",
+  "title": "Access Part 2 · Cannulation techniques",
+  "series": "Vascular Access Series",
+  "code": "2222",
+  "seconds": 20,
+  "note": "Questions match the quiz in the Access Part 2 deck (version 6). The code 2222 is printed on the slides and in their QR codes.",
+  "rounds": [
+    {
+      "title": "Needles and techniques",
+      "questions": [
+        {
+          "q": "A brand-new fistula is ready for its first needling. What does our Trust guideline say?",
+          "options": [
+            "Two 15G needles, to reach the prescribed flow quickly",
+            "Two 17G needles for at least 3 sessions, then review the gauge",
+            "The largest gauge the vessel will take",
+            "Two 14G needles if the thrill is strong"
+          ],
+          "answer": 1,
+          "why": "Start small: two 17G needles for at least 3 sessions, then re-evaluate the gauge and blood flow together using the gauge-to-flow table.",
+          "source": "ENHT REN 101 – Needling New Fistula and Grafts (2024)"
+        },
+        {
+          "q": "Our units buy needles from different suppliers. How do you confirm the needle gauge?",
+          "options": [
+            "By the colour of the wings",
+            "Read the gauge printed on the needle or pack",
+            "Use the same colour as last session",
+            "Ask the patient which colour they usually have"
+          ],
+          "answer": 1,
+          "why": "Wing colours vary between suppliers, so the same colour can mean a different size at another unit. Always read the gauge printed on the needle or pack.",
+          "source": "ENHT REN 101 – Needling New Fistula and Grafts (2024), Appendix 3 (gauge and blood flow table)"
+        },
+        {
+          "q": "Which needling technique is the default for both AV fistulas and AV grafts?",
+          "options": [
+            "Area puncture",
+            "Buttonhole",
+            "Rope ladder",
+            "Whichever spot looks easiest on the day"
+          ],
+          "answer": 2,
+          "why": "Rope ladder spreads the sites along the whole vessel so each one heals. Buttonhole is for fistulas only – never grafts – and area puncture is avoided because it causes aneurysms.",
+          "source": "BRS/VASBI – Needling of AV Fistulae and Grafts (2018); ENHT REN 61 – AVF Buttonhole Cannulation protocol (2024)"
+        }
+      ]
+    },
+    {
+      "title": "Preparing, needling and removing",
+      "questions": [
+        {
+          "q": "Skin prep before needling: which one matches ENHT practice?",
+          "options": [
+            "2% chlorhexidine wipe, then needle straight away",
+            "0.5% chlorhexidine in 70% alcohol: 30 s scrub, 30 s air-dry, no touching",
+            "70% alcohol for 10 s, then feel for the vein again",
+            "Soap and water only"
+          ],
+          "answer": 1,
+          "why": "The patient washes the arm first. Then clean with 0.5% chlorhexidine in 70% alcohol, back and forth for 30 seconds, let it air-dry for 30 seconds, and don’t palpate the sites again.",
+          "source": "ENHT Doc 1868 – AVF or Graft Connection and Disconnection (v02); ENHT Doc 566 – Prevention and Management of Haemodialysis Access Related Infections (v003)"
+        },
+        {
+          "q": "A patient needs lidocaine before needling. Who can give it?",
+          "options": [
+            "Any trained member of the dialysis team",
+            "A registered nurse, once it is prescribed",
+            "The patient, from their own supply",
+            "A clinical support worker, if the nurse is busy"
+          ],
+          "answer": 1,
+          "why": "Lidocaine must be prescribed, checked and given by a registered nurse (0.3 ml at each site). On the pain pathway it comes after distraction, a cold spray and numbing cream.",
+          "source": "ENHT Doc 1868 – AVF or Graft Connection and Disconnection (v02), section 6.1.4"
+        },
+        {
+          "q": "Taking the needles out at the end of dialysis: which is right?",
+          "options": [
+            "Arterial needle first, then press hard with the palm",
+            "Venous needle first; gauze and two-finger pressure – keep the thrill",
+            "Both needles together, then a tight dressing",
+            "Press down firmly while the needle is still coming out"
+          ],
+          "answer": 1,
+          "why": "Venous first, then arterial. Remove each needle at the angle it went in and press only once it is out, with sterile gauze and two fingers – too much pressure can clot the access.",
+          "source": "ENHT Doc 1868 – AVF or Graft Connection and Disconnection (v02), disconnection steps"
+        }
+      ]
+    },
+    {
+      "title": "Complications",
+      "questions": [
+        {
+          "q": "The venous needle infiltrates during dialysis: the site swells and hurts. What do you do first?",
+          "options": [
+            "Turn the blood flow up to clear it",
+            "Push the needle in further",
+            "Stop the blood pump and clamp",
+            "Put ice straight onto the skin"
+          ],
+          "answer": 2,
+          "why": "Stop the pump and clamp, remove the affected needle and press gently with gauze – keep the thrill. Then cool with a wrapped compress, rest the site, document and report.",
+          "source": "Common UK unit practice; UK Kidney Association – Vascular Access for Haemodialysis (2023) (haematoma)"
+        },
+        {
+          "q": "Before needling, you feel no thrill and hear no bruit. What do you do?",
+          "options": [
+            "Needle anyway – the flow may come back",
+            "Use a smaller needle",
+            "Don’t needle – escalate the same day",
+            "Wait and recheck at the next session"
+          ],
+          "answer": 2,
+          "why": "No thrill or bruit means the access has probably clotted. Don’t needle it. Escalate the same day: Renal Access CNS team in hours, standard referral out of hours.",
+          "source": "UK Kidney Association – Vascular Access for Haemodialysis (2023), 4.5"
+        },
+        {
+          "q": "A needle site is painful and red: VIP score 2. What does the Trust guideline say?",
+          "options": [
+            "Needle as normal and recheck next week",
+            "A renal nurse reviews first; swab it and needle away from the site",
+            "Needle through it, then apply mupirocin",
+            "Stop dialysis for today"
+          ],
+          "answer": 1,
+          "why": "VIP 2: a renal nurse reviews before needling, swab the site, needle away from it and record the score. VIP 3 or 4: don’t needle without advice from the medical team.",
+          "source": "ENHT Doc 566 – Prevention and Management of Haemodialysis Access Related Infections (v003), Appendix 3 (VIP score)"
+        }
+      ]
+    }
+  ]
+}
