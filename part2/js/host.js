@@ -606,6 +606,7 @@ function renderRemote() {
       ? btn('Download results (CSV)', 'csv', 'ghost') + btn('End session', 'end', 'danger')
       : roundBtns(state.r + 1 < set.rounds.length ? state.r + 1 : -1) + btn('Final results', 'fin', state.r >= set.rounds.length - 1 ? '' : 'ghost', state.r >= set.rounds.length - 1);
   }
+  if (ph !== 'final') buttons += btn('End session (start fresh)', 'end', 'danger');
   view.innerHTML = `<div class="rm">${head}${body}<div class="rm-btns">${buttons}</div></div>`;
   controls.innerHTML = '';
   if (ph === 'lobby') updateLobbyNames();
