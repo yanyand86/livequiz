@@ -1,0 +1,142 @@
+{
+  "id": "part3",
+  "title": "Access Part 3 · Renal dialysis catheters",
+  "series": "Vascular Access Series",
+  "code": "3333",
+  "seconds": 30,
+  "note": "Questions match the quiz slides in the Access Part 3 RDC deck (December 2026). Code 3333 is printed on the slides and in their QR code. Each round sets its own timer: Round 1 30 seconds, Round 2 20 seconds.",
+  "rounds": [
+    {
+      "title": "What do you tell the patient?",
+      "seconds": 30,
+      "questions": [
+        {
+          "q": "A patient's cap is off and the clamp is broken. What should they do first?",
+          "options": [
+            "Pinch the tubing between the damage and the skin, call 999, lie on the left side, feet up, head down",
+            "Tape over the end and bring it to the next session",
+            "Pull the line out and press on the site",
+            "Sit upright and rinse the end with tap water"
+          ],
+          "answer": 0,
+          "why": "Pinching stops air getting into the line (air embolism). They lie on the left side, feet up and head down, until help arrives.",
+          "source": "ENHT leaflet: Caring for your haemodialysis catheter (v4, May 2023)"
+        },
+        {
+          "q": "The line has fallen out completely. What is the advice?",
+          "options": [
+            "Push it back in and tape it down",
+            "Press firmly with a clean towel and call the unit – 999 if the bleeding is heavy",
+            "Cover it with a plaster and wait for the next session",
+            "Lie on the left side and wait"
+          ],
+          "answer": 1,
+          "why": "Firm pressure stops the bleeding while help is arranged. Call 999 if the bleeding is heavy or won't stop.",
+          "source": "ENHT leaflet: Caring for your haemodialysis catheter (v4, May 2023)"
+        },
+        {
+          "q": "The line has slipped out a little since yesterday. What should they do?",
+          "options": [
+            "Gently push it back in",
+            "Tape it tighter and carry on",
+            "Never push it back in – contact the unit straight away",
+            "Mention it at the next session"
+          ],
+          "answer": 2,
+          "why": "Pushing it back could cause infection or send it into the wrong vessel. The unit needs to check it straight away.",
+          "source": "ENHT leaflet: Caring for your haemodialysis catheter (v4, May 2023)"
+        },
+        {
+          "q": "Fever and chills, and the exit site is red and oozing. What now?",
+          "options": [
+            "Take paracetamol and mention it next session",
+            "Clean the site with alcohol gel at home",
+            "Take the dressing off to let it air",
+            "Phone the dialysis unit or the renal ward immediately"
+          ],
+          "answer": 3,
+          "why": "It may be a line infection: they may need antibiotics, and the line may have to come out.",
+          "source": "ENHT leaflet: Caring for your haemodialysis catheter (v4, May 2023)"
+        },
+        {
+          "q": "The dressing got wet in the shower and is peeling off. What's the advice?",
+          "options": [
+            "Contact the unit for a dressing change, and keep the line dry",
+            "Leave it until the next session",
+            "Cover it with a household plaster",
+            "Take it off and leave the site open to the air"
+          ],
+          "answer": 0,
+          "why": "The dressing stays on, dry and intact – no swimming or deep baths.",
+          "source": "ENHT leaflet: Caring for your haemodialysis catheter (v4, May 2023)"
+        }
+      ]
+    },
+    {
+      "title": "Catheter care",
+      "seconds": 20,
+      "questions": [
+        {
+          "q": "Which vein is the first choice for a tunnelled RDC?",
+          "options": [
+            "Femoral",
+            "Right internal jugular",
+            "Left subclavian",
+            "Left internal jugular"
+          ],
+          "answer": 1,
+          "why": "A short, straight route to the right atrium. Avoid the subclavian: it causes central vein stenosis.",
+          "source": "UKKA Vascular Access guideline (2023)"
+        },
+        {
+          "q": "The line flushes easily but won't draw back. Most likely cause?",
+          "options": [
+            "A clamp left closed",
+            "Too much lock solution",
+            "A fibrin sheath acting as a flap valve",
+            "An exit-site infection"
+          ],
+          "answer": 2,
+          "why": "Flushing pushes the flap open; drawing back sucks it over the holes. Hand over to a dialysis nurse and follow REN 062.",
+          "source": "ENHT REN 062 v4; UKKA (2023)"
+        },
+        {
+          "q": "How much lock solution goes into each lumen?",
+          "options": [
+            "Exactly the volume printed on that lumen",
+            "5 mL in every lumen",
+            "The printed volume plus 0.5 mL",
+            "The same in both lumens, whatever is printed"
+          ],
+          "answer": 0,
+          "why": "Arterial and venous can differ. Too much spills into the blood – with citrate, tingling or an odd taste; too little lets the tip clot.",
+          "source": "ENHT RDC Line Locks (Doc 2122 v004)"
+        },
+        {
+          "q": "At ENHT, flows that stay below what level start the urokinase pathway?",
+          "options": [
+            "100 mL/min",
+            "200 mL/min",
+            "250 mL/min",
+            "300 mL/min"
+          ],
+          "answer": 1,
+          "why": "REN 062: 100–200 mL/min means urokinase on dialysis; below 100, an alteplase or TauroLock-U dwell. The UKKA target is still 300 or more.",
+          "source": "ENHT REN 062 v4"
+        },
+        {
+          "q": "On a tunnelled jugular line, when do the exit-site stitches on the chest come out?",
+          "options": [
+            "After 48 hours",
+            "After 3–5 days",
+            "After 10–14 days, depending on healing",
+            "Never – they dissolve"
+          ],
+          "answer": 2,
+          "why": "That's our SOP. The neck insertion-wound stitches come out sooner, at 7–10 days.",
+          "source": "ENHT RDC Connection and Disconnection SOP (Doc 1869 v1)"
+        }
+      ]
+    }
+  ]
+}
