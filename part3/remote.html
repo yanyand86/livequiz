@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Renal Quiz · remote</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffb81c'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' font-family='Arial' font-weight='900'%3ERQ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="host">
+  <header class="bar">
+    <div class="brand"><span class="logo">RQ</span> Renal Quiz <span class="set" id="setTitle"></span></div>
+    <div class="status" id="status"></div>
+  </header>
+  <main class="view" id="view" aria-live="polite"></main>
+  <footer class="controls" id="controls"></footer>
+  <div class="card corner hidden" id="corner"></div>
+  <script>window.RQ_MODE = 'remote';</script>
+  <script type="module" src="js/host.js"></script>
+</body>
+</html>
